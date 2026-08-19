@@ -1,0 +1,24 @@
+{
+  "name": "careflow-ai-final",
+  "version": "1.5.0",
+  "private": true,
+  "description": "Deploy-ready CareFlow AI with PostgreSQL persistence, Gemini assistant, ML journey intelligence, polished dark mode, functional session status and improved navigation UX.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "train": "node scripts/train-models.js",
+    "test": "node --test tests/*.test.js",
+    "test:gemini": "node scripts/test-gemini.js",
+    "test:db": "node scripts/test-database.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3"
+  }
+}

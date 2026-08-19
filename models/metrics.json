@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-08-19T16:13:53.423Z",
+  "note": "Hackathon prototype metrics on deterministic synthetic/curated data; not clinical validation.",
+  "symptomRouting": {
+    "records": 850,
+    "split": "80/20",
+    "accuracy": 99.4
+  },
+  "queueETA": {
+    "records": 12000,
+    "split": "80/20",
+    "mae": 14.79,
+    "rmse": 19.69,
+    "r2": 0.971
+  },
+  "labETA": {
+    "records": 9000,
+    "split": "80/20",
+    "mae": 8.2,
+    "rmse": 10.9,
+    "r2": 0.94
+  },
+  "noShow": {
+    "records": 7000,
+    "split": "80/20",
+    "accuracy": 70.3
+  }
+}

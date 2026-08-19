@@ -1,0 +1,4 @@
+const test=require('node:test'); const assert=require('node:assert/strict'); const ml=require('../lib/ml');
+test('symptom model routes chest pain to cardiology or urgent care signal',()=>{const r=ml.analyzeSymptoms('I have chest pain and heart racing'); assert.equal(r.specialty,'Cardiology'); assert.ok(['Routine','Urgent','Emergency'].includes(r.urgency));});
+test('queue ETA rises with more patients',()=>{const base={avgConsultMin:10,doctorDelayMin:0,minutesUntilStart:0,checkedIn:1,queuePaused:0,historicalNoShowRate:.1,hourOfDay:18}; const a=ml.predictQueue({...base,patientsAhead:2}); const b=ml.predictQueue({...base,patientsAhead:12}); assert.ok(b.minutes>a.minutes);});
+test('lab ETA is positive',()=>{const r=ml.predictLab({samplesAhead:20,machinesAvailable:2,testComplexity:2,urgentPriority:0,staffOnDuty:3,hourOfDay:13}); assert.ok(r.minutes>0);});

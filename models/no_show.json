@@ -1,0 +1,1 @@
+{"type":"logistic_regression","weights":[-0.7650101656042009,0.47384226183599915,0.05214845868695913,0.008599621621439107,-0.7797672774990183,-0.007354477557058523,0.04011915121523992],"featureNames":["previousNoShows","cancellations","leadDays","reminderConfirmed","eveningSlot","firstVisit"]}
